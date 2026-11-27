@@ -1,3 +1,13 @@
+> **wheetazlab fork.** The `wheethome` branch is upstream's `local-server`
+> branch (Spyfall without Firebase: `server.mjs` keeps rooms in memory and syncs
+> players over socket.io) plus a `Dockerfile` and an image workflow that
+> publishes `ghcr.io/wheetazlab/spyfall` for linux/amd64 and linux/arm64. The
+> Google Tag Manager and AdSense scripts are removed from `index.html`.
+>
+> ```bash
+> docker run -p 3000:3000 ghcr.io/wheetazlab/spyfall:wheethome
+> ```
+
 spyfall
 =======
 
